@@ -1,0 +1,15 @@
+{
+  "apkVersionCode": 2,
+  "apkVersionName": "1.1.0",
+  "dataVersion": 2,
+  "updatedAt": "2026-12-17",
+  "notes": "已同步24页详单、修正D2汉密尔顿住宿图、移除角标并支持OTA更新",
+  "payloadPaths": [
+    "payload.enc"
+  ],
+  "apkEncUrls": [
+    "https://ghproxy.net/https://github.com/zhanghanzhou/nz-fiji-2027-ota/releases/download/v1.1.0/app-release.apk.enc",
+    "https://mirror.ghproxy.com/https://github.com/zhanghanzhou/nz-fiji-2027-ota/releases/download/v1.1.0/app-release.apk.enc",
+    "https://github.com/zhanghanzhou/nz-fiji-2027-ota/releases/download/v1.1.0/app-release.apk.enc"
+  ]
+}
